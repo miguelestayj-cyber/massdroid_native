@@ -135,7 +135,7 @@ data class PlayerV1Support(
 )
 
 /** The bytes of compressed audio the server may stream ahead; see [PlayerV1Support.bufferCapacity]. */
-const val SENDSPIN_BUFFER_CAPACITY_BYTES = 4_000_000
+const val SENDSPIN_BUFFER_CAPACITY_BYTES = 12_000_000
 
 /** The commands the player answers. `set_output_delay` is not offered (owner decision, 2026-10-24). */
 val SENDSPIN_PLAYER_COMMANDS: List<String> = listOf("volume", "mute")
