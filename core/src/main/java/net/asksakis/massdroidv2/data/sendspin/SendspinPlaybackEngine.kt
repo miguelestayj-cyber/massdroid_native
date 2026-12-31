@@ -64,7 +64,7 @@ abstract class SendspinPlaybackEngine(context: Context) : SendspinAudioEngine {
         // Hard memory ceiling for the encoded frame queue. The server streams
         // ahead up to the requested buffer_capacity (~4 MB ~= 30 s of FLAC), so
         // this must stay well above it; it is only a runaway backstop.
-        private const val MAX_ENCODED_BUFFER_BYTES = 10_000_000L
+        private const val MAX_ENCODED_BUFFER_BYTES = 30_000_000L
         private const val OPUS_MAX_INPUT_SIZE = 64 * 1024
         private const val FLAC_MAX_INPUT_SIZE = 256 * 1024
         // Producer backpressure: keep roughly this much decoded PCM in the
